@@ -1,0 +1,20 @@
+{
+  "name": "pypkgsize",
+  "package": "pypkgsize",
+  "version": "1.0.0",
+  "title": "مكتبة pypkgsize — مكتبة pkgsize للغة APL للغة APL",
+  "description": "مكتبة pkgsize للغة APL. كلمات عربية للغة APL تلف حزمة pkgsize.",
+  "entry": "pypkgsize_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pypkgsize"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pypkgsize"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pypkgsize"
+}
